@@ -7,6 +7,39 @@
   "icon": "assets/icon.png",
   "packages": [
     {
+      "identifier": "bypass",
+      "name": " 𝐅𝐅𝐕𝐍 𝐁𝐘𝐏𝐀𝐒𝐒 𝐕𝟒 ",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": " 𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ",
+      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T07:15:00Z",
+      "download": "packages/shadow.3105",
+      "sha256": "b1a405058f4a631c9a819ac5c25b6a7cdab74c0baaf690fd8157d34a88300667",
+      "size": 7088583,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "assets/dns.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
       "identifier": "dns",
       "name": " 𝐃𝐍𝐒 • ( 𝟓𝟑𝐛𝟑𝐚𝟓 ) ",
       "author": "qphungios",
