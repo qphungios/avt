@@ -19,7 +19,7 @@
         "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
       ],
       "publishedAt": "2026-09-15T07:15:00Z",
-      "download": "packages/shadow.3105",
+      "download": "packages/bypassv4.3105",
       "sha256": "b1a405058f4a631c9a819ac5c25b6a7cdab74c0baaf690fd8157d34a88300667",
       "size": 7088583,
       "supportedOS": [
@@ -30,7 +30,7 @@
       ],
       "featured": true,
       "isPrivate": false,
-      "icon": "assets/dns.png",
+      "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
