@@ -764,6 +764,72 @@
         "assets/IMG_1208.png"
       ],
       "password": "@qphungios"
+    },
+    {
+      "identifier": "bdvi",
+      "name": "𝐃𝐕𝐈̣ 𝐓𝐑𝐀̆́𝐍𝐆 𝐗𝐀𝐍𝐇 ( 𝐁𝐚̣̂𝐭 𝐍𝐠𝐨𝐚̀𝐢 )",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐝𝐢̣𝐧𝐡 𝐯𝐢̣ )",
+      "tags": [
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐝𝐢̣𝐧𝐡 𝐯𝐢̣ )",
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐝𝐢̣𝐧𝐡 𝐯𝐢̣ )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/dviv3.3105",
+      "sha256": "3f9809cfedfadf67af28d3298273b83f7d249432d7c5e90db6e94a8d106db7e6",
+      "size": 4292355,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
+      "identifier": "bdvinan",
+      "name": "𝐃𝐕𝐈̣ 𝐓𝐑𝐀̆́𝐍𝐆 𝐕𝐀̀𝐍𝐆 ( 𝐁𝐚̣̂𝐭 𝐍𝐠𝐨𝐚̀𝐢 )",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐝𝐢̣𝐧𝐡 𝐯𝐢̣ )",
+      "tags": [
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐝𝐢̣𝐧𝐡 𝐯𝐢̣ )",
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐝𝐢̣𝐧𝐡 𝐯𝐢̣ )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/dviv4.3105",
+      "sha256": "b6b31cd083978888f533e189f29cab650d39284cea4ea42a96b3483ef58bd97c",
+      "size": 4292343,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
     }
   ]
 }
