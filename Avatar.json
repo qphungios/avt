@@ -30,7 +30,7 @@
       ],
       "featured": true,
       "isPrivate": false,
-      "icon": "assets/dns.png",
+      "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
@@ -119,8 +119,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/anten.3105",
-      "sha256": "fbb2516ff2eba80823c358b7b9014cd20da014436c2caa9de37322fc8a1f6d52",
-      "size": 47921,
+      "sha256": "ccfa342122b6df595fd7c760348da512d3c5b55fcebcdfb412f783d7bad31eec",
+      "size": 47943,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -185,8 +185,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/botanten.3105",
-      "sha256": "5ff8f729bafa3399a15c150bc8e224501f2a0a584ce06e565574732acdd4b0d9",
-      "size": 47925,
+      "sha256": "4080caec25b9c9198cdfbc00b6f2a5fff3b0c68b2f1e0582f60c2a8d299f24f8",
+      "size": 47944,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -284,8 +284,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/neckanten.3105",
-      "sha256": "6c4b15cccc0bb8152ab1cabbdfc31d9d96871450e3c7d1e7239c62ae57e594ab",
-      "size": 47931,
+      "sha256": "f66728627246ea98fa8bf20a2a04722d622deff2d49ffdb72c8361664da48426",
+      "size": 47944,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -350,8 +350,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/draganten.3105",
-      "sha256": "feec2948667f5db470468cf5de25207fa96afb72bf054cd283b47d0b10ae6d8b",
-      "size": 48475,
+      "sha256": "18985fe3f6d289c8d41d18137c48b1da839cee90e94df7a2e1c5cd40a5c43a61",
+      "size": 48488,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -416,8 +416,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/headanten.3105",
-      "sha256": "b7c87b562ce6cf959ac7d1f819bb108cebfb9f6f3bceea7ab112be2df660d0cd",
-      "size": 47931,
+      "sha256": "dcf69122083baf646e41af502da3e103c3cf6309d636d221516f0dfe1c2f7e40",
+      "size": 47944,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -434,6 +434,39 @@
         "assets/IMG_1208.png"
       ],
       "password": "@qphungios"
+    },
+    {
+      "identifier": "headantenv2",
+      "name": "𝐅𝐅𝐕𝐍 𝐇𝐄𝐀𝐃 𝐕𝟐+ 𝐀𝐍𝐓𝐄𝐍 ( 𝟒𝟎% )",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/headv2.3105",
+      "sha256": "c2adf7169dbd5d8cb3bd60b0bb7009ee91d55d669256e0489b66827501c25692",
+      "size": 47944,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungioz"
     },
     {
       "identifier": "bnhaimbot2",
@@ -515,8 +548,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/bunganten.3105",
-      "sha256": "a5fbcfbc32ef0a39bc3cee9fc527f0982dc84cb53609c0927742cdc1c76a88dc",
-      "size": 48500,
+      "sha256": "3667a5442d676383b5915095846f969eb33fadd349566d8d5e9244955b802c65",
+      "size": 48505,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -647,8 +680,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/magicanten.3105",
-      "sha256": "4d0c8e0570f5c19aa03b5baf2cc4ce7ad6707005c63e613ea815e2649a0f9d68",
-      "size": 47932,
+      "sha256": "76b04c71bfdd7a80fc6faac37006cd44278daecca1022dac795ea269d0a99515",
+      "size": 47945,
       "supportedOS": [
     {
       "minimum": "15.0",
