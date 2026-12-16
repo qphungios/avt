@@ -7,6 +7,39 @@
   "icon": "assets/icon.png",
   "packages": [
     {
+      "identifier": "bypass",
+      "name": " 𝐁𝐲𝐩𝐚𝐬𝐬 𝐀𝐯𝐚𝐭𝐚𝐫",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": " 𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ",
+      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "tags": [
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+      ],
+      "publishedAt": "2026-09-15T07:15:00Z",
+      "download": "packages/bypass.3105",
+      "sha256": "d9e3c1a2f5093e6e09adcf1575b9dd7e7532cdf7ea67d6c97e5ab23427905dc0",
+      "size": 3087354,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "assets/dns.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
       "identifier": "dns",
       "name": " 𝐃𝐍𝐒 • ( 𝟓𝟑𝐛𝟑𝐚𝟓 ) ",
       "author": "qphungios",
