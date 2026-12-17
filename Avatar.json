@@ -4,7 +4,7 @@
   "name": "𝐇𝟒𝐜𝐤 • 𝐅𝐫𝐞𝐞 𝐅𝐢𝐫𝐞 𝐕𝐍",
   "description": "make by @qphungios",
   "accentColor": "#008080",
-  "icon": "assets/icon.png",
+  "icon": "assets/logo.png",
   "packages": [
     {
       "identifier": "bypass",
