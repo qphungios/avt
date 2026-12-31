@@ -797,6 +797,36 @@
         "assets/IMG_1208.png"
       ],
       "password": "@qphungios"
+    },
+    {
+      "identifier": "modv1",
+      "name": "𝐅𝐅𝐕𝐍 MOD ALOK V1",
+      "author": "qphungios",
+      "version": "1.0.0",
+      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "description": "𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
+      "category": "MOD",
+      "tags": [
+        "MOD",
+        "MOD"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/alokv1.3105",
+      "sha256": "e5c84afe1b071e70a7a6e801b909c32f47c5b53b600c3fb92e3b77b374e6e9d0",
+      "size": 48036,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/alokv1.png"
+      ],
+      "password": "@qphungios"
     }
   ]
-}
+} 
