@@ -812,8 +812,8 @@
       ],
       "publishedAt": "2026-09-15T08:00:00Z",
       "download": "packages/alokv1.3105",
-      "sha256": "e5c84afe1b071e70a7a6e801b909c32f47c5b53b600c3fb92e3b77b374e6e9d0",
-      "size": 48036,
+      "sha256": "563f24c888a151b20c99974a642d61b8c6151dbf0d28f33d3817bbc2cf3eaef2",
+      "size": 2556314,
       "supportedOS": [
     {
       "minimum": "15.0",
